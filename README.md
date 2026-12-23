@@ -1,5 +1,7 @@
 # Harshvardhan
 
+![Animated skills banner: C++ and backend engineering, AWS serverless projects, forward deployed engineering](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2900&pause=1100&color=327CAF&vCenter=true&width=490&height=44&lines=C%2B%2B+%26+Backend+Engineering;AWS+Serverless+Projects;Forward+Deployed+Engineering)
+
 Computer science student interested in backend engineering, systems programming, and cloud deployment. I build C++ projects that apply data structures to practical problems and explore serverless application design on AWS.
 
 ## Featured projects
