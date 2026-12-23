@@ -1,29 +1,20 @@
-# Hi there 👋 I’m Harshvardhan  
-### Pupil at Codeforces | Competitive Coder | C++  
+# Harshvardhan
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&width=550&lines=Hey+there!+I'm+Harshvardhan!;Pupil+at+Codeforces+🏆;Competitive+Coder+%7C+C%2B%2B+Enthusiast;Always+Learning+Something+New+🚀)](https://git.io/typing-svg)
+Computer science student interested in backend engineering, systems programming, and cloud deployment. I build C++ projects that apply data structures to practical problems and explore serverless application design on AWS.
 
----
+## Featured projects
 
-## 🛠️ My GitHub Stats  
-![Harshvardhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Harshvardhan10012&show_icons=true&theme=radical&count_private=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshvardhan10012&layout=compact&theme=tokyonight)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Harshvardhan10012&theme=tokyonight)
+| Project | What it does |
+| --- | --- |
+| [Dynamic Interval Scheduler](https://github.com/Harshvardhan10012/dynamic-interval-scheduler) | C++ REST backend that detects interval conflicts in logarithmic time using a lazy-propagation segment tree, with a real-time visualization dashboard. |
+| [Secret Santa, Sorted](https://github.com/Harshvardhan10012/secret-santa-sorted) | Serverless gift exchange built with AWS Lambda, API Gateway, and DynamoDB for WeMakeDevs Winter Hacks 2026. |
 
----
+## Competitive programming
 
-## 🐍 Contribution Graph Animation  
-![Snake animation](https://github.com/Harshvardhan10012/Harshvardhan10012/blob/output/github-contribution-grid-snake.svg)
+I practice data structures and algorithms in C++. See my [Codeforces solutions](https://github.com/Harshvardhan10012/codeforces).
 
----
+## Certification
 
-## ⚡ Technologies & Tools
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+[![Forward Deployed Engineer — SolutionGigs](https://img.shields.io/badge/Forward_Deployed_Engineer-SolutionGigs-176B87)](https://solutiongigs.in/certificate/SG-FDE-2026-TMQ5HT4)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Computer Networks](https://img.shields.io/badge/Computer%20Networks-%23007396.svg?style=for-the-badge)
-![Operating Systems](https://img.shields.io/badge/Operating%20Systems-%23007396.svg?style=for-the-badge)
-
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
+[Verify the Forward Deployed Engineer certificate](https://solutiongigs.in/certificate/SG-FDE-2026-TMQ5HT4) · Issued December 2026
