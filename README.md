@@ -15,7 +15,7 @@ Computer science student interested in backend engineering, systems programming,
 
 | Pull request | Contribution | Status |
 | --- | --- | --- |
-| [P4 Tutorials #776](https://github.com/p4lang/tutorials/pull/776) | Fixed Python 3 MAC address decoding and corrected conversion tests. Verified all 256 byte values in each of six positions across 1,536 local cases. | Open · 5/5 checks passed |
+| [P4 Tutorials #776](https://github.com/p4lang/tutorials/pull/776) | Fixed Python 3 MAC address decoding and corrected conversion tests. Verified all 256 byte values in each of six positions across 1,536 local cases. | Merged |
 | [Eloholic #129](https://github.com/isharghura/eloholic/pull/129) | Fixed the Coach panel link to the agent setup instructions. | Merged |
 | [First Contributions #130488](https://github.com/firstcontributions/first-contributions/pull/130488) | Completed the onboarding tutorial and joined the contributor list. | Merged |
 
